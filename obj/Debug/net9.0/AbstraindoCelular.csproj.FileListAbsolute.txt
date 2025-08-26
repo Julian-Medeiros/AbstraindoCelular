@@ -1,0 +1,14 @@
+E:\AbstraindoCelular\bin\Debug\net9.0\AbstraindoCelular.exe
+E:\AbstraindoCelular\bin\Debug\net9.0\AbstraindoCelular.deps.json
+E:\AbstraindoCelular\bin\Debug\net9.0\AbstraindoCelular.runtimeconfig.json
+E:\AbstraindoCelular\bin\Debug\net9.0\AbstraindoCelular.dll
+E:\AbstraindoCelular\bin\Debug\net9.0\AbstraindoCelular.pdb
+E:\AbstraindoCelular\obj\Debug\net9.0\AbstraindoCelular.GeneratedMSBuildEditorConfig.editorconfig
+E:\AbstraindoCelular\obj\Debug\net9.0\AbstraindoCelular.AssemblyInfoInputs.cache
+E:\AbstraindoCelular\obj\Debug\net9.0\AbstraindoCelular.AssemblyInfo.cs
+E:\AbstraindoCelular\obj\Debug\net9.0\AbstraindoCelular.csproj.CoreCompileInputs.cache
+E:\AbstraindoCelular\obj\Debug\net9.0\AbstraindoCelular.dll
+E:\AbstraindoCelular\obj\Debug\net9.0\refint\AbstraindoCelular.dll
+E:\AbstraindoCelular\obj\Debug\net9.0\AbstraindoCelular.pdb
+E:\AbstraindoCelular\obj\Debug\net9.0\AbstraindoCelular.genruntimeconfig.cache
+E:\AbstraindoCelular\obj\Debug\net9.0\ref\AbstraindoCelular.dll
